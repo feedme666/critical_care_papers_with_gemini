@@ -10812,5 +10812,92 @@
         }
       ]
     }
+  },
+  {
+    "id": 300,
+    "type": "guideline",
+    "題名": "集中治療室に入室した成人患者における心房細動管理ガイドライン（フランス集中治療医学会）",
+    "original_title": "Guidelines for the management of atrial fibrillation in adult patients admitted to an intensive care unit",
+    "筆頭著者": null,
+    "作成団体": "フランス集中治療医学会（Société de Réanimation de Langue Française: SRLF）",
+    "雑誌名_巻号_出版年_ページ": "Ann Intensive Care. 2026;16:100159.",
+    "雑誌名巻号出版年_ページ": "Ann Intensive Care. 2026;16:100159.",
+    "登録日": "2026-12-12",
+    "タグ": [
+      "循環器系",
+      "ガイドライン・提言"
+    ],
+    "pmid": 42894798,
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42894798/"
+  },
+  {
+    "id": 301,
+    "type": "guideline",
+    "題名": "外傷性脳損傷（TBI）管理に関する専門家コンセンサスガイドライン 2026（SNCC–ISCCM）",
+    "original_title": "Expert Consensus Guidelines for the Management of Traumatic Brain Injury—2026",
+    "筆頭著者": null,
+    "作成団体": "Society of Neurocritical Care (SNCC)（インド集中治療医学会［ISCCM］公式承認）",
+    "雑誌名_巻号_出版年_ページ": "Indian J Crit Care Med. 2026 Sep;30(9):726-742.",
+    "雑誌名巻号出版年_ページ": "Indian J Crit Care Med. 2026 Sep;30(9):726-742.",
+    "登録日": "2026-12-12",
+    "タグ": [
+      "脳神経系",
+      "外傷",
+      "ガイドライン・提言"
+    ],
+    "pmid": null,
+    "pubmed_link": null
+  },
+  {
+    "id": 302,
+    "type": "guideline",
+    "題名": "成人における感染性および自己免疫性脳炎疑いの管理に関する英国合同諸学会ナショナルガイドライン（2026年改訂版）",
+    "original_title": "Management of suspected infectious and autoimmune encephalitis in adults – National Guidelines from the United Kingdom Joint Societies",
+    "筆頭著者": null,
+    "作成団体": "英国合同諸学会（Association of British Neurologists [ABN]、British Infection Association [BIA]、Society of Acute Medicine [SAM]、UK Health Security Agency [UKHSA]、Clinical Virology Network [CVN]、Encephalitis International [EI] ほか）",
+    "雑誌名_巻号_出版年_ページ": "J Infect. 2026 Oct 12:106873.",
+    "雑誌名巻号出版年_ページ": "J Infect. 2026 Oct 12:106873.",
+    "登録日": "2026-12-12",
+    "タグ": [
+      "脳神経系",
+      "感染・炎症系",
+      "ガイドライン・提言"
+    ],
+    "pmid": 42863638,
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42863638/"
+  },
+  {
+    "id": 303,
+    "type": "guideline",
+    "題名": "右心不全に関する米国心不全学会（HFSA）サイエンティフィック・ステートメント",
+    "original_title": "Heart Failure Society of America Scientific Statement on Right Heart Failure",
+    "筆頭著者": null,
+    "作成団体": "米国心不全学会（Heart Failure Society of America: HFSA）",
+    "雑誌名_巻号_出版年_ページ": "J Card Fail. 2026 Oct 27:S1071-9164(26)00492-6.",
+    "雑誌名巻号出版年_ページ": "J Card Fail. 2026 Oct 27:S1071-9164(26)00492-6.",
+    "登録日": "2026-12-12",
+    "タグ": [
+      "循環器系",
+      "ガイドライン・提言"
+    ],
+    "pmid": 42946324,
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42946324/"
+  },
+  {
+    "id": 304,
+    "type": "guideline",
+    "題名": "心原性ショックにおける一時的機械的循環補助（tMCS）：EAPCIおよびESC-ACVC臨床コンセンサス・ステートメント（2026年改訂版）",
+    "original_title": "Temporary mechanical circulatory support in cardiogenic shock: A clinical consensus statement of the European Association of Percutaneous Cardiovascular Interventions (EAPCI) and the Association for Acute CardioVascular Care (ACVC) of the ESC",
+    "筆頭著者": null,
+    "作成団体": "欧州経皮的心血管インターベンション学会（EAPCI）・欧州心臓病学会急性心血管ケア部会（ESC-ACVC）",
+    "雑誌名_巻号_出版年_ページ": "Eur Heart J. 2026 Oct 14:ehag708.",
+    "雑誌名巻号出版年_ページ": "Eur Heart J. 2026 Oct 14:ehag708.",
+    "登録日": "2026-12-12",
+    "タグ": [
+      "循環器系",
+      "ガイドライン・提言"
+    ],
+    "pmid": 42870411,
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42870411/"
   }
 ]
