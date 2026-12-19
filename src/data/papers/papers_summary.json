@@ -10970,5 +10970,148 @@
     ],
     "pmid": 43145426,
     "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43145426/"
+  },
+  {
+    "id": 309,
+    "type": "paper",
+    "題名": "持続的腎代替療法を要する重症患者におけるリン含有補充液対無リン補充液の有効性と安全性：多施設ランダム化比較試験",
+    "original_title": "Phosphate-containing versus phosphate-free replacement solution in critically ill patients requiring continuous renal replacement therapy: a randomized controlled trial",
+    "筆頭著者": "Lu Jin",
+    "作成団体": null,
+    "雑誌名_巻号_出版年_ページ": "Ren Fail. 2026 Dec;48(1):2741989.",
+    "雑誌名巻号出版年_ページ": "Ren Fail. 2026 Dec;48(1):2741989.",
+    "登録日": "2026-12-18",
+    "タグ": [
+      "腎尿路系",
+      "内分泌・代謝系",
+      "ランダム化比較試験"
+    ],
+    "pmid": 43094053,
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43094053/",
+    "研究の種類": {
+      "判定": "優越性試験",
+      "確度": "高",
+      "根拠": [
+        {
+          "ソース": "pdf",
+          "内容": "Methods（Sample size）において、48時間以内低リン血症発生率を無リン群50%対リン含有群20%と想定し、両側α=0.05・検出力80%で群間差を検出するよう各群39例（脱落10%見込み計90例）を設計した優越性試験である。",
+          "位置": "Methods (Sample size)"
+        }
+      ],
+      "判定履歴": [
+        {
+          "日付": "2026-12-18",
+          "判定": "優越性試験",
+          "方法": "PDF全文読解"
+        }
+      ]
+    }
+  },
+  {
+    "id": 310,
+    "type": "paper",
+    "題名": "敗血症疑い患者に対する病院前抗菌薬投与：PITSTOP-Antibiotics 2×2要因ランダム化比較試験",
+    "original_title": "Prehospital Antibiotics for Patients With Suspected Sepsis: The PITSTOP-Antibiotics Factorial Randomized Clinical Trial",
+    "筆頭著者": "Damon C. Scales",
+    "作成団体": null,
+    "雑誌名_巻号_出版年_ページ": "JAMA. 2026 Nov 24:e2625627. doi: 10.1001/jama.2026.25627.",
+    "雑誌名巻号出版年_ページ": "JAMA. 2026 Nov 24:e2625627. doi: 10.1001/jama.2026.25627.",
+    "登録日": "2026-12-19",
+    "タグ": [
+      "感染・炎症系",
+      "ランダム化比較試験"
+    ],
+    "pmid": 43076168,
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43076168/",
+    "研究の種類": {
+      "判定": "優越性試験",
+      "確度": "高",
+      "根拠": [
+        {
+          "ソース": "pdf",
+          "内容": "Methods（Statistical Analysis）において、ベースライン院内死亡率を17〜23%と仮定し、5%の絶対死亡率低下を両側α=0.05・検出力80%で検出するよう各群1,020例を設計した優越性試験である。",
+          "位置": "Methods (Statistical Analysis)"
+        }
+      ],
+      "判定履歴": [
+        {
+          "日付": "2026-12-19",
+          "判定": "優越性試験",
+          "方法": "PDF全文読解"
+        }
+      ]
+    }
+  },
+  {
+    "id": 311,
+    "type": "paper",
+    "題名": "敗血症疑い患者に対する病院前輸液蘇生：PITSTOP-Fluids 2×2要因ランダム化比較試験",
+    "original_title": "Prehospital Fluid Resuscitation for Patients With Suspected Sepsis: The PITSTOP-Fluids Factorial Randomized Clinical Trial",
+    "筆頭著者": "Damon C. Scales",
+    "作成団体": null,
+    "雑誌名_巻号_出版年_ページ": "JAMA. 2026 Nov 24:e2625614. doi: 10.1001/jama.2026.25614.",
+    "雑誌名巻号出版年_ページ": "JAMA. 2026 Nov 24:e2625614. doi: 10.1001/jama.2026.25614.",
+    "登録日": "2026-12-19",
+    "タグ": [
+      "感染・炎症系",
+      "循環器系",
+      "ランダム化比較試験"
+    ],
+    "pmid": 43076208,
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43076208/",
+    "研究の種類": {
+      "判定": "優越性試験",
+      "確度": "高",
+      "根拠": [
+        {
+          "ソース": "pdf",
+          "内容": "Methods（Statistical Analysis）において、ベースライン院内死亡率を17〜23%と仮定し、静脈路確保例約1,020例で死亡率23%→16%または17%→11%への低下を両側α=0.05・検出力80%で検出するよう設計した優越性試験である。",
+          "位置": "Methods (Statistical Analysis)"
+        }
+      ],
+      "判定履歴": [
+        {
+          "日付": "2026-12-19",
+          "判定": "優越性試験",
+          "方法": "PDF全文読解"
+        }
+      ]
+    }
+  },
+  {
+    "id": 312,
+    "type": "paper",
+    "題名": "人工呼吸管理中患者による鎮静療法の自己管理に関する多施設ランダム化比較試験",
+    "original_title": "Randomized clinical trial of self-management of sedative therapy by mechanically ventilated patients",
+    "筆頭著者": "Linda L. Chlan",
+    "作成団体": null,
+    "雑誌名_巻号_出版年_ページ": "Ann Am Thorac Soc. 2026 Dec 1;23(12):1839-1848.",
+    "雑誌名巻号出版年_ページ": "Ann Am Thorac Soc. 2026 Dec 1;23(12):1839-1848.",
+    "登録日": "2026-12-19",
+    "タグ": [
+      "呼吸器系",
+      "脳神経系",
+      "ランダム化比較試験"
+    ],
+    "pmid": 42554300,
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42554300/",
+    "研究の種類": {
+      "判定": "優越性試験",
+      "確度": "高",
+      "根拠": [
+        {
+          "ソース": "pdf",
+          "内容": "Methods（Statistical analysis）において、先行パイロット研究に基づき190例（患者あたり最低7回の不安評価）で自己管理鎮静の通常ケアに対する予備的有効性を両側α=0.05で検証するよう設計した優越性試験である。",
+          "位置": "Methods (Statistical analysis)"
+        }
+      ],
+      "判定履歴": [
+        {
+          "日付": "2026-12-19",
+          "判定": "優越性試験",
+          "方法": "PDF全文読解"
+        }
+      ]
+    }
   }
 ]
