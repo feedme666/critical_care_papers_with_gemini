@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/critical_care_papers_with_gemini/static/css/main.80bb8a2f.css",
-    "main.js": "/critical_care_papers_with_gemini/static/js/main.14a7006c.js",
+    "main.js": "/critical_care_papers_with_gemini/static/js/main.43ca380c.js",
     "static/js/2212.63281bb2.chunk.js": "/critical_care_papers_with_gemini/static/js/2212.63281bb2.chunk.js",
     "static/js/3108.44e49240.chunk.js": "/critical_care_papers_with_gemini/static/js/3108.44e49240.chunk.js",
     "static/js/8503.004ca21d.chunk.js": "/critical_care_papers_with_gemini/static/js/8503.004ca21d.chunk.js",
@@ -224,7 +224,11 @@
     "static/js/9640.1a42af3d.chunk.js": "/critical_care_papers_with_gemini/static/js/9640.1a42af3d.chunk.js",
     "static/js/475.1a46a8f5.chunk.js": "/critical_care_papers_with_gemini/static/js/475.1a46a8f5.chunk.js",
     "static/js/3438.ff59ec04.chunk.js": "/critical_care_papers_with_gemini/static/js/3438.ff59ec04.chunk.js",
+    "static/js/873.d785044b.chunk.js": "/critical_care_papers_with_gemini/static/js/873.d785044b.chunk.js",
     "static/js/9013.4398f052.chunk.js": "/critical_care_papers_with_gemini/static/js/9013.4398f052.chunk.js",
+    "static/js/4395.efc96bd4.chunk.js": "/critical_care_papers_with_gemini/static/js/4395.efc96bd4.chunk.js",
+    "static/js/6808.3635d055.chunk.js": "/critical_care_papers_with_gemini/static/js/6808.3635d055.chunk.js",
+    "static/js/2613.343b6984.chunk.js": "/critical_care_papers_with_gemini/static/js/2613.343b6984.chunk.js",
     "static/js/6744.4fae5b9d.chunk.js": "/critical_care_papers_with_gemini/static/js/6744.4fae5b9d.chunk.js",
     "static/js/5611.81a8306c.chunk.js": "/critical_care_papers_with_gemini/static/js/5611.81a8306c.chunk.js",
     "static/js/6822.23293181.chunk.js": "/critical_care_papers_with_gemini/static/js/6822.23293181.chunk.js",
@@ -297,11 +301,11 @@
     "static/js/6453.7a30ffae.chunk.js": "/critical_care_papers_with_gemini/static/js/6453.7a30ffae.chunk.js",
     "index.html": "/critical_care_papers_with_gemini/index.html",
     "main.80bb8a2f.css.map": "/critical_care_papers_with_gemini/static/css/main.80bb8a2f.css.map",
-    "main.14a7006c.js.map": "/critical_care_papers_with_gemini/static/js/main.14a7006c.js.map",
+    "main.43ca380c.js.map": "/critical_care_papers_with_gemini/static/js/main.43ca380c.js.map",
     "6453.7a30ffae.chunk.js.map": "/critical_care_papers_with_gemini/static/js/6453.7a30ffae.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.80bb8a2f.css",
-    "static/js/main.14a7006c.js"
+    "static/js/main.43ca380c.js"
   ]
 }
